@@ -27,4 +27,4 @@
   * [CMake][cmake-pt]
 
 [home]: https://github.com/TomazMartins/ttl/wiki
-[cmake-pt]: 
+[cmake-pt]: https://github.com/TomazMartins/ttl/wiki/CMake-(pt)
