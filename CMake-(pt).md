@@ -1,2 +1,2 @@
 # O que é?
-**_Cmake_** é sistema multiplataforma, de licença livre, que permite o gerenciamento de processos de construção (_build_) de softwares escritos em C++. Para isso, utiliza-se de geração automatizada de arquivos de geração padrão.
+**_CMake_** é sistema multiplataforma, de licença livre, que permite o gerenciamento de processos de construção (_build_) de softwares escritos em C++. Para isso, utiliza-se de geração automatizada de arquivos de geração padrão.
