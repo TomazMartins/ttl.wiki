@@ -1,2 +1,4 @@
-# Sobre o CMake
-**CMake** é um sistema multiplataforma, de licença livre, que permite o gerenciamento de processos de construção (_build_) de softwares escritos em C++. Para isso, utiliza-se de geração automatizada de arquivos de geração padrão.
+# O CMake
+**CMake** é um sistema multiplataforma, de licença livre, que permite o gerenciamento de processos de construção (_build_) de softwares escritos em C++. Para isso, utiliza-se de geração automatizada de arquivos de geração padrão nativos do sistema em uso. A partir de arquivos de configuração próprios, chamados de **CMakeLists.txt**, pode-se solicitar ao que o CMake crie arquivos de geração com o intuito de compilar código-fonte, criar bibliotecas (estáticas ou dinâmicas), empacotadores e executáveis.
+
+CMake suporta a criação de projetos com complexa hierarquia de diretórios e dependência de diversas bibliotecas. É possível também o suporte de projetos em que o executável final é construído apenas quando diversos executáveis intermediários são construídos em uma ordem específica.
