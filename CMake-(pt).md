@@ -48,3 +48,8 @@ include_directories( "${PROJECT_SOURCE_DIR}" )
 #
 add_executable( test ${PROJECT_SOURCE_DIR}/hello.cpp )
 ```
+
+# Referências Bibliográficas
+KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
+
+TUAN, Nguyen Anh. **Learning CMake: A beginner's guide**. Disponível em: <https://tuannguyen68.gitbooks.io/learning-cmake-a-beginner-s-guide/content/index.html>. Acesso em: 10 de Dezembro de 2016.
