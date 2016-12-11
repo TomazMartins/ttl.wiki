@@ -49,6 +49,29 @@ include_directories( "${PROJECT_SOURCE_DIR}" )
 add_executable( test ${PROJECT_SOURCE_DIR}/hello.cpp )
 ```
 
+Agora, explicando linha por linha:
+
+A primeira linha utiliza-se do comando `cmake_minimum_required( )`, que serve para indicar a versão mínima do CMake a ser utilizada para que o _script_ funcione corretamente.
+
+A terceira linha, `project( Hello )`, utiliza o comando `project( )` que serve para indicar o nome que o projeto irá receber. No caso, _Hello_.
+
+As linhas
+
+```cmake
+set( CMAKE_BINARY_DIR ${CMAKE_SOURCE_DIR}/bin )
+set( EXECUTABLE_OUTPUT_PATH ${PROJECT_BINARY_DIR}/bin )
+set( LIBRARY_OUTPUT_PATH ${PROJECT_BINARY_DIR}/lib )
+```
+
+Utilizam-se do comando `set( )`, que serve para declarar uma variável e atribuir um valor a ela. A variável `CMAKE_BINARY_DIR`, `CMAKE_SOURCE_DIR` e `PROJECT_BINARY_DIR` já são variáveis do CMake. Cada uma representa um determinado dado, apresentaos a seguir:
+
+* `CMAKE_BINARY_DIR`: indica o raíz da árvore de diretórios relativos aos binários do projeto. Por padrão, coincide com o diretório apontado por `CMAKE_SOURCE_DIR`.
+* `CMAKE_SOURCE_DIR`: indica a raíz da árvore de diretórios do projeto do CMake.
+* `PROJECT_BINARY_DIR`:contém o caminho completo para a raíz do projeto.
+
+As variáveis `EXECUTABLE_OUTPUT_PATH` e `LIBRARY_OUTPUT_PATH` foram declaradas agora e atribuído à elas um caminho indicando o local dos binários (executáveis) e das bibliotecas, respectivamente.
+
+
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
 
