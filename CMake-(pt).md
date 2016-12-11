@@ -67,10 +67,21 @@ Utilizam-se do comando `set( )`, que serve para declarar uma variável e atribui
 
 * `CMAKE_BINARY_DIR`: indica o raíz da árvore de diretórios relativos aos binários do projeto. Por padrão, coincide com o diretório apontado por `CMAKE_SOURCE_DIR`.
 * `CMAKE_SOURCE_DIR`: indica a raíz da árvore de diretórios do projeto do CMake.
-* `PROJECT_BINARY_DIR`:contém o caminho completo para a raíz do projeto.
+* `PROJECT_BINARY_DIR`: contém o caminho completo para a raíz da árvore de binários do projeto.
+* `PROJECT_SOURCE_DIR`: contém o caminho completo para a raíz do projeto.
 
 As variáveis `EXECUTABLE_OUTPUT_PATH` e `LIBRARY_OUTPUT_PATH` foram declaradas agora e atribuído à elas um caminho indicando o local dos binários (executáveis) e das bibliotecas, respectivamente.
 
+A linha 17 contém o comando `include_directories( )` inclui um diretório ao projeto.
+
+A linha 21 contém o comando `add_executable( )` adiciona um executável, a partir do(s) código(s) fonte(s) indicado(s) no comando.
+
+Para finalizar, basta agora solicitar a construção do projeto pelo CMake, utilizando-se das linhas de comando:
+
+```bash
+$ cmake -H. -Bbuild
+$ cmake --build build -- -j3
+```
 
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
