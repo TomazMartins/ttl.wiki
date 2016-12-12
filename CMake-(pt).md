@@ -101,7 +101,16 @@ O termo ```<name>``` é o nome que o objeto executável se chamará, construído
 
 As opções ```WIN32```, ```MACOSX_BUNDLE``` e ```EXCLUDE_FROM_ALL```, quando usadas, acionam essas propriedades. Para maiores detalhes, deve-se verificar a documentação.
 
-**Sintaxes Alternativas**
+### ```add_library( )```
+
+**Definição**
+```
+```
+
+**Sintaxe**
+```cmake
+```
+
 
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
