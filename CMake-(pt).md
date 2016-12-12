@@ -85,6 +85,24 @@ $ cmake --build build -- -j3
 
 ## Principais Comandos
 
+### ```add_executable( )```
+
+**Definição**
+```
+Adiciona um executável ao projeto, a partir do arquivo fonte especificado.
+```
+
+**Sintaxe**
+```cmake
+add_executable( <name> [WIN32] [MACOSX_BUNDLE] [EXCLUDE_FROM_ALL] source_1 [source_2...] )
+```
+
+O termo ```<name>``` é o nome que o objeto executável se chamará, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O local em que o objeto ```<name>``` será construído é, por padrão, o diretório raíz. Para alterar isso deve-se reconfigurar a variável ```CMAKE_RUNTIME_OUTPUT_DIRECTORY```. Para isso, usa-se o comando ```set( )```.
+
+As opções ```WIN32```, ```MACOSX_BUNDLE``` e ```EXCLUDE_FROM_ALL```, quando usadas, acionam essas propriedades. Para maiores detalhes, deve-se verificar a documentação.
+
+**Sintaxes Alternativas**
+
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
 
