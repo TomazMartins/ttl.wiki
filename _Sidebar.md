@@ -31,4 +31,4 @@
 [home]: https://github.com/TomazMartins/ttl/wiki
 [cmake-pt]: https://github.com/TomazMartins/ttl/wiki/CMake-(pt)
 [basic-pt]: https://github.com/TomazMartins/ttl/wiki/CMake-(pt)#o-b%C3%A1sico
-[main-commands-pt]:
+[main-commands-pt]: https://github.com/TomazMartins/ttl/wiki/CMake-(pt)#principais-comandos
