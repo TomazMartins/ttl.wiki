@@ -83,6 +83,8 @@ $ cmake -H. -Bbuild
 $ cmake --build build -- -j3
 ```
 
+## Principais Comandos
+
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
 
