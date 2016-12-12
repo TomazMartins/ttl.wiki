@@ -25,6 +25,10 @@
 **Ferramentas de _Build_**
 
   * [CMake][cmake-pt]
+    1. [O Básico][basic-pt]
+    2. [Principais Comandos][main-commands-pt]
 
 [home]: https://github.com/TomazMartins/ttl/wiki
 [cmake-pt]: https://github.com/TomazMartins/ttl/wiki/CMake-(pt)
+[basic-pt]:
+[main-commands-pt]:
