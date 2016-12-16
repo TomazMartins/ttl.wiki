@@ -97,7 +97,7 @@ Adiciona um executável ao projeto, a partir do arquivo fonte especificado.
 add_executable( <name> [WIN32] [MACOSX_BUNDLE] [EXCLUDE_FROM_ALL] source_1 [source_2...] )
 ```
 
-O termo ```<name>``` é o nome que o objeto executável se chamará, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O local em que o objeto ```<name>``` será construído é, por padrão, o diretório raíz. Para alterar isso deve-se reconfigurar a variável ```CMAKE_RUNTIME_OUTPUT_DIRECTORY```. Para isso, usa-se o comando ```set( )```.
+O termo ```<name>``` é o nome que o objeto executável terá, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O local em que o objeto ```<name>``` será construído é, por padrão, o diretório raíz. Para alterar isso deve-se reconfigurar a variável ```CMAKE_RUNTIME_OUTPUT_DIRECTORY```. Para isso, usa-se o comando ```set( )```.
 
 As opções ```WIN32```, ```MACOSX_BUNDLE``` e ```EXCLUDE_FROM_ALL```, quando usadas, acionam essas propriedades. Para maiores detalhes, deve-se verificar a documentação.
 
@@ -113,8 +113,13 @@ Adiciona uma biblioteca ao projeto usando o arquivo fonte especificado.
 add_library( <name> [STATIC | SHARED | MODULE] [EXCLUDE_FROM_ALL] source_1 [source_2...] )
 ```
 
-O termo ```<name>``` é o nome que o objeto executável se chamará, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O nome que a biblioteca receberá dependerá da plataforma em que se estar desenvolvimento, pois o nom é gerado conforme a plataforma nativa (```lib<name>.a``` ou ```<name>.lib```).
+O termo ```<name>``` é o nome que o objeto executável ter0á, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O nome que a biblioteca receberá dependerá da plataforma em que se estar desenvolvimento, pois o nome é gerado conforme a plataforma nativa (```lib<name>.a``` ou ```<name>.lib```).
 
+As principais opções na sintaxe de adição de bibliotecas seguem abaixo:
+
+* ```STATIC```:
+* ```SHARED```:
+* ```MODULE```:
 
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
