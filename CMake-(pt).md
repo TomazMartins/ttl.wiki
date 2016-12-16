@@ -117,9 +117,9 @@ O termo ```<name>``` é o nome que o objeto executável ter0á, construído a pa
 
 As principais opções na sintaxe de adição de bibliotecas seguem abaixo:
 
-* ```STATIC```:
-* ```SHARED```:
-* ```MODULE```:
+* ```STATIC```: coleção de arquivos de objetos que são _linkados_ (vinculados) a outro destino quando usados.
+* ```SHARED```: coleção de arquivos de objetos que são _linkados_ dinamicamente e carregados em tempo de execução.
+* ```MODULE```: _plugins_ não _linkados_ a outros destinos, mas que podem ser carregados dinamicamente em tempo de execução.
 
 # Referências Bibliográficas
 KITWARE. **CMake**. Disponível em: <https://cmake.org/>. Acesso em: 09 de Dezembro de 2016.
