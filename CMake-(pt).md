@@ -105,11 +105,15 @@ As opções ```WIN32```, ```MACOSX_BUNDLE``` e ```EXCLUDE_FROM_ALL```, quando us
 
 **Definição**
 ```
+Adiciona uma biblioteca ao projeto usando o arquivo fonte especificado.
 ```
 
 **Sintaxe**
 ```cmake
+add_library( <name> [STATIC | SHARED | MODULE] [EXCLUDE_FROM_ALL] source_1 [source_2...] )
 ```
+
+O termo ```<name>``` é o nome que o objeto executável se chamará, construído a partir do arquivo fonte mencionado na chamada do comando (```source_1```). É importante ressaltar que o ```<name>``` deve ser **único**. O nome que a biblioteca receberá dependerá da plataforma em que se estar desenvolvimento, pois o nom é gerado conforme a plataforma nativa (```lib<name>.a``` ou ```<name>.lib```).
 
 
 # Referências Bibliográficas
